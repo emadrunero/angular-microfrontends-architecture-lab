@@ -1,0 +1,59 @@
+.layout{
+
+    height:calc(100vh - 70px);
+
+    background:#F4F7FB;
+
+}
+
+.sidebar{
+
+    width:260px;
+
+    border:none;
+
+    background:#fff;
+
+    box-shadow:3px 0 18px rgba(0,0,0,.08);
+
+}
+
+.main-content{
+
+    min-height:calc(100vh - 130px);
+
+    padding:30px;
+
+    background:#F4F7FB;
+
+}
+
+/* Tablet */
+
+@media(max-width:992px){
+
+    .sidebar{
+
+        width:220px;
+
+    }
+
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+    .sidebar{
+
+        display:none;
+
+    }
+
+    .main-content{
+
+        padding:16px;
+
+    }
+
+}

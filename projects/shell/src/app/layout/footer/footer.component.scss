@@ -1,0 +1,19 @@
+// ─── Footer Component ────────────────────────────────────────────────────────
+
+.footer {
+  height: 48px;
+  background: #1a1f36;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.45);
+  letter-spacing: 0.3px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+
+  span {
+    color: #7c83fd;
+    font-weight: 700;
+  }
+}

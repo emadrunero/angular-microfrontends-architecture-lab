@@ -1,0 +1,112 @@
+<div class="card shadow-sm">
+  <div class="card-body">
+    <div class="table-responsive">
+      <table class="table table-hover table-striped align-middle">
+        <thead class="table-dark">
+          <tr>
+            <th>ID</th>
+            <th>Nombres</th>
+            <th>Apellidos</th>
+            <th>Email</th>
+            <th>Estado</th>
+            <th class="text-center">Acciones</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          @for (persona of personas(); track persona.id) {
+            <tr>
+              <td>
+                {{ persona.id }}
+              </td>
+
+              <td>
+                {{ persona.nombres }}
+              </td>
+
+              <td>
+                {{ persona.apellidos }}
+              </td>
+
+              <td>
+                {{ persona.email }}
+              </td>
+              <td>
+                <span
+                  class="status-badge"
+                  [ngClass]="persona.estado ? 'active' : 'inactive'"
+                >
+                  <mat-icon>
+                    {{ persona.estado ? "check_circle" : "cancel" }}
+                  </mat-icon>
+
+                  {{ persona.estado ? "ACTIVO" : "INACTIVO" }}
+                </span>
+              </td>
+
+              <td class="text-center">
+                <div class="btn-group">
+                  <button
+                    class="btn btn-info btn-sm"
+                    (click)="verPersona(persona.id)"
+                  >
+                    Ver
+                  </button>
+                  <button
+                    class="btn btn-warning btn-sm"
+                    (click)="editarPersona(persona.id)"
+                  >
+                    Editar
+                  </button>
+                  <button
+                    class="btn btn-danger btn-sm"
+                    (click)="eliminarPersona(persona.id)"
+                  >
+                    Eliminar
+                  </button>
+                </div>
+              </td>
+            </tr>
+          } @empty {
+            <tr>
+              <td colspan="5" class="text-center text-muted py-4">
+                No existen registros
+              </td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+
+    <nav class="mt-4">
+      <ul class="pagination justify-content-center">
+        <li class="page-item" [class.disabled]="currentPage() === 0">
+          <button type="button" class="page-link" (click)="previousPage()">
+            Anterior
+          </button>
+        </li>
+
+        <li class="page-item disabled">
+          <span class="page-link">
+            Página
+
+            {{ currentPage() + 1 }}
+
+            de
+
+            {{ totalPages() }}
+          </span>
+        </li>
+
+        <li
+          class="page-item"
+          [class.disabled]="currentPage() + 1 >= totalPages()"
+        >
+          <button type="button" class="page-link" (click)="nextPage()">
+            Siguiente
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</div>

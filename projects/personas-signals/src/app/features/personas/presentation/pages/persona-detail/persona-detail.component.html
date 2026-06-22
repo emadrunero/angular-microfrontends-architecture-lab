@@ -1,0 +1,59 @@
+<div class="container mt-4">
+  @if (loading()) {
+    <div class="text-center">
+      <div class="spinner-border"></div>
+    </div>
+  } @else {
+    <app-card>
+      <div card-title>Detalle Persona</div>
+
+      <div card-content>
+        <div class="row">
+          <div class="col-md-6 mb-3">
+            <strong>Identificación:</strong>
+            {{ persona()?.identificacion }}
+          </div>
+
+          <div class="col-md-6 mb-3">
+            <strong>Nombres:</strong>
+            {{ persona()?.nombres }}
+          </div>
+
+          <div class="col-md-6 mb-3">
+            <strong>Apellidos:</strong>
+            {{ persona()?.apellidos }}
+          </div>
+
+          <div class="col-md-6 mb-3">
+            <strong>Email:</strong>
+            {{ persona()?.email }}
+          </div>
+
+          <div class="col-md-6 mb-3">
+            <strong>Teléfono:</strong>
+            {{ persona()?.telefono }}
+          </div>
+
+          <div class="col-md-6 mb-3">
+            <strong>Edad:</strong>
+            {{ persona()?.edad }}
+          </div>
+
+          <div class="col-md-6 mb-3">
+            <strong>Estado:</strong>
+
+            @if (persona()?.estado) {
+              <span class="badge bg-success"> Activo </span>
+            } @else {
+              <span class="badge bg-danger"> Inactivo </span>
+            }
+          </div>
+        </div>
+      </div>
+
+      <div card-footer>
+        <button class="btn btn-secondary" (click)="regresar()">Regresar</button>
+      </div>
+    </app-card>
+  }
+</div>

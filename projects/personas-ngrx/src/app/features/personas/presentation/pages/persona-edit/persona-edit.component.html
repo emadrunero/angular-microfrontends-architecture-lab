@@ -1,0 +1,11 @@
+<div class="container mt-4">
+  <app-card>
+    <div card-title>Editar Persona</div>
+    <div card-content>
+      @if (persona$ | async; as persona) {
+        <app-persona-form-ngrx   [validationErrors]="facade.validationErrors$ | async" [persona]="persona" (guardar)="guardar($event)">
+        </app-persona-form-ngrx>
+      }
+    </div>
+  </app-card>
+</div>

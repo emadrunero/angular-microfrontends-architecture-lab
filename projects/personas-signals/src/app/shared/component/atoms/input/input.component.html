@@ -1,0 +1,35 @@
+<div class="mb-3">
+  <label class="form-label">
+    {{ label() }}
+
+    @if (required()) {
+      <span class="text-danger">*</span>
+    }
+  </label>
+
+  @if (uppercase()) {
+    <input class="form-control" [type]="type()" [placeholder]="placeholder()" [formControl]="control()" appUppercase />
+  } @else if (onlyNumbers()) {
+    <input
+      class="form-control"
+      [type]="type()"
+      [placeholder]="placeholder()"
+      [formControl]="control()"
+      appOnlyNumbers
+    />
+  } @else {
+    <input class="form-control" [type]="type()" [placeholder]="placeholder()" [formControl]="control()" />
+  }
+
+  @if (control().invalid && control().touched) {
+    <small class="text-danger">
+      @if (control().errors?.['required']) {
+        Campo requerido
+      }
+
+      @if (control().errors?.['email']) {
+        Correo inválido
+      }
+    </small>
+  }
+</div>

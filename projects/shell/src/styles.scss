@@ -1,0 +1,57 @@
+/* You can add global styles to this file, and also import other style files */
+/* ===========================================================
+   Angular Enterprise Lab
+   Global Styles
+   =========================================================== */
+
+@use "@angular/material" as mat;
+
+@use "bootstrap/scss/bootstrap";
+
+
+/*==========================================
+=            THEME COLORS
+==========================================*/
+
+:root {
+  --primary: #1565c0;
+  --primary-light: #1e88e5;
+
+  --secondary: #42a5f5;
+
+  --success: #43a047;
+
+  --warning: #ffb300;
+
+  --danger: #e53935;
+
+  --background: #f4f7fb;
+
+  --surface: #ffffff;
+
+  --border: #e4e7ec;
+
+  --text: #37474f;
+
+  --text-light: #607d8b;
+
+  --shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+
+  --radius: 16px;
+}
+html,
+body{
+
+    height:100%;
+    margin:0;
+
+    background:var(--background);
+
+    font-family:Inter,Roboto,"Helvetica Neue",sans-serif;
+
+}
+*{
+
+    box-sizing:border-box;
+
+}

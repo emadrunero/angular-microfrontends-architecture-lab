@@ -1,0 +1,161 @@
+.dashboard{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:30px;
+
+}
+
+.welcome{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    box-shadow:0 6px 20px rgba(0,0,0,.08);
+
+}
+
+.welcome h1{
+
+    margin:0;
+
+    color:#1E3A5F;
+
+}
+
+.welcome p{
+
+    margin-top:10px;
+
+    color:#607D8B;
+
+}
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:20px;
+
+}
+
+.card{
+
+    padding:30px;
+
+    border-radius:18px;
+
+    color:white;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.card mat-icon{
+
+    font-size:42px;
+
+    width:42px;
+
+    height:42px;
+
+}
+
+.card h2{
+
+    margin:0;
+
+    font-size:36px;
+
+}
+
+.blue{
+
+    background:linear-gradient(135deg,#1565C0,#42A5F5);
+
+}
+
+.green{
+
+    background:linear-gradient(135deg,#2E7D32,#66BB6A);
+
+}
+
+.red{
+
+    background:linear-gradient(135deg,#C62828,#EF5350);
+
+}
+
+.purple{
+
+    background:linear-gradient(135deg,#6A1B9A,#AB47BC);
+
+}
+
+.content{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:20px;
+
+}
+
+.content mat-card{
+
+    border-radius:18px;
+
+    box-shadow:0 6px 20px rgba(0,0,0,.08);
+
+}
+
+mat-card-header{
+
+    margin-bottom:20px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+}
+
+ul{
+
+    margin:0;
+
+    padding-left:18px;
+
+}
+
+li{
+
+    margin-bottom:14px;
+
+}
+
+@media(max-width:900px){
+
+.content{
+
+grid-template-columns:1fr;
+
+}
+
+}
